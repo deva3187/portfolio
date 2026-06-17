@@ -1,0 +1,188 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#F5F3FF;
+color:#1F2937;
+}
+
+nav{
+background:#312E81;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+color:white;
+font-size:24px;
+font-weight:600;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+.hero{
+display:flex;
+justify-content:space-around;
+align-items:center;
+min-height:90vh;
+padding:50px;
+background:linear-gradient(135deg,#F5F3FF,#EDE9FE);
+}
+
+.hero-content{
+max-width:600px;
+}
+
+.hero-content h1{
+font-size:55px;
+}
+
+.hero-content span{
+color:#6366F1;
+}
+
+.hero-content h2{
+margin:15px 0;
+color:#6366F1;
+}
+
+.hero-content p{
+line-height:1.8;
+}
+
+.hero-image img{
+width:300px;
+border-radius:50%;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#6366F1;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.btn:hover{
+background:#4F46E5;
+}
+
+section{
+padding:80px 10%;
+}
+
+section h2{
+margin-bottom:25px;
+color:#312E81;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card,
+.project{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+border-left:5px solid #A78BFA;
+transition:0.3s;
+}
+
+.card:hover,
+.project:hover{
+transform:translateY(-8px);
+}
+
+.project{
+margin-bottom:20px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th{
+background:#312E81;
+color:white;
+}
+
+th,td{
+padding:15px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+form{
+display:flex;
+flex-direction:column;
+}
+
+form input,
+form textarea{
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+form button{
+padding:12px;
+background:#6366F1;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:6px;
+}
+
+form button:hover{
+background:#4F46E5;
+}
+
+footer{
+background:#312E81;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.reveal{
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
